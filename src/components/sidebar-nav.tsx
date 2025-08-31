@@ -26,7 +26,7 @@ export function SidebarNav() {
       <SidebarHeader>
         <div className="flex items-center gap-2 p-2">
             <Sparkles className="w-8 h-8 text-accent" />
-            <span className="text-xl font-bold font-headline text-primary">Tale Weaver</span>
+            <span className="text-xl font-bold font-headline text-primary"> LearnPlay 📚🎲</span>
         </div>
       </SidebarHeader>
       <SidebarContent>

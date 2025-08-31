@@ -8,7 +8,7 @@ export default function WelcomePage() {
       <div className="flex items-center justify-center space-x-4 mb-6">
         <Sparkles className="h-16 w-16 text-accent animate-pulse" />
         <h1 className="text-6xl font-bold font-headline text-primary tracking-tight">
-          Tale Weaver
+        LearnPlay 📚🎲
         </h1>
         <Sparkles className="h-16 w-16 text-accent animate-pulse" />
       </div>
